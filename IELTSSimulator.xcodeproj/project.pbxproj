@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		ED40062A2E83FF3700C4BA12 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = ED4006292E83FF3700C4BA12 /* FirebaseAI */; };
+		ED40062C2E83FF3700C4BA12 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = ED40062B2E83FF3700C4BA12 /* FirebaseAnalytics */; };
+		ED40062E2E83FF3700C4BA12 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = ED40062D2E83FF3700C4BA12 /* FirebaseAnalyticsCore */; };
+		ED4006302E83FF3700C4BA12 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = ED40062F2E83FF3700C4BA12 /* FirebaseAnalyticsIdentitySupport */; };
+		ED4006322E83FF3700C4BA12 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = ED4006312E83FF3700C4BA12 /* FirebaseAppCheck */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		ED4006082E83FB1000C4BA12 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -37,6 +45,13 @@
 			);
 			target = ED4005F52E83FB0E00C4BA12 /* IELTSSimulator */;
 		};
+		ED4006272E83FDFB00C4BA12 /* Exceptions for "IELTSSimulator" folder in "IELTSSimulatorUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"GoogleService-Info.plist",
+			);
+			target = ED4006102E83FB1000C4BA12 /* IELTSSimulatorUITests */;
+		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -44,6 +59,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				ED4006192E83FB1000C4BA12 /* Exceptions for "IELTSSimulator" folder in "IELTSSimulator" target */,
+				ED4006272E83FDFB00C4BA12 /* Exceptions for "IELTSSimulator" folder in "IELTSSimulatorUITests" target */,
 			);
 			path = IELTSSimulator;
 			sourceTree = "<group>";
@@ -65,6 +81,11 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				ED4006302E83FF3700C4BA12 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				ED40062C2E83FF3700C4BA12 /* FirebaseAnalytics in Frameworks */,
+				ED40062E2E83FF3700C4BA12 /* FirebaseAnalyticsCore in Frameworks */,
+				ED4006322E83FF3700C4BA12 /* FirebaseAppCheck in Frameworks */,
+				ED40062A2E83FF3700C4BA12 /* FirebaseAI in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,6 +146,11 @@
 			);
 			name = IELTSSimulator;
 			packageProductDependencies = (
+				ED4006292E83FF3700C4BA12 /* FirebaseAI */,
+				ED40062B2E83FF3700C4BA12 /* FirebaseAnalytics */,
+				ED40062D2E83FF3700C4BA12 /* FirebaseAnalyticsCore */,
+				ED40062F2E83FF3700C4BA12 /* FirebaseAnalyticsIdentitySupport */,
+				ED4006312E83FF3700C4BA12 /* FirebaseAppCheck */,
 			);
 			productName = IELTSSimulator;
 			productReference = ED4005F62E83FB0E00C4BA12 /* IELTSSimulator.app */;
@@ -208,6 +234,9 @@
 			);
 			mainGroup = ED4005ED2E83FB0E00C4BA12;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = ED4005F72E83FB0E00C4BA12 /* Products */;
 			projectDirPath = "";
@@ -630,6 +659,45 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.3.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		ED4006292E83FF3700C4BA12 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		ED40062B2E83FF3700C4BA12 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		ED40062D2E83FF3700C4BA12 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		ED40062F2E83FF3700C4BA12 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		ED4006312E83FF3700C4BA12 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = ED4006282E83FF3700C4BA12 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = ED4005EE2E83FB0E00C4BA12 /* Project object */;
 }

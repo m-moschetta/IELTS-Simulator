@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Questa app ha bisogno di accedere al microfono per simulare l'esame di speaking IELTS e valutare la tua performance.</string>
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>remote-notification</string>

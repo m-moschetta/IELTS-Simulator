@@ -7,12 +7,20 @@
 
 import SwiftUI
 import SwiftData
+import FirebaseCore
+import FirebaseAI
 
 @main
 struct IELTSSimulatorApp: App {
+    init() {
+        FirebaseApp.configure()
+        // TODO: App Check setup can be added here when ready
+    }
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            IELTSSession.self,
+            IELTSPart.self,
+            Transcript.self
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
